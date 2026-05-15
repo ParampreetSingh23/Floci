@@ -1,0 +1,16 @@
+{
+  "000000000000/us-east-1::000000000000::assessment-code-server" : {
+    "repositoryArn" : "arn:aws:ecr:us-east-1:000000000000:repository/assessment-code-server",
+    "registryId" : "000000000000",
+    "repositoryName" : "assessment-code-server",
+    "repositoryUri" : "000000000000.dkr.ecr.us-east-1.localhost:5100/assessment-code-server",
+    "createdAt" : "2026-05-15T16:11:57.057283509Z",
+    "imageTagMutability" : "MUTABLE",
+    "scanOnPush" : false,
+    "encryptionType" : "AES256",
+    "kmsKey" : null,
+    "lifecyclePolicyText" : null,
+    "repositoryPolicyText" : null,
+    "tags" : { }
+  }
+}

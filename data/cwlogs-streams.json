@@ -1,0 +1,92 @@
+{
+  "000000000000/us-east-1::/ecs/code-server-task::2026/05/15/code-server/ee8281a6df03446886bf8db012abea65" : {
+    "logGroupName" : "/ecs/code-server-task",
+    "logStreamName" : "2026/05/15/code-server/ee8281a6df03446886bf8db012abea65",
+    "createdTime" : 1778863442612,
+    "firstEventTimestamp" : 1778863442740,
+    "lastEventTimestamp" : 1778864308008,
+    "lastIngestionTime" : 1778864308008,
+    "uploadSequenceToken" : "a861d6cb-6e79-47be-8b6c-3aab29a0c3c8",
+    "storedBytes" : 13329
+  },
+  "000000000000/us-east-1::/ecs/code-server-task::2026/05/15/code-server/38aa61185d764623b526c5ce1fbfae33" : {
+    "logGroupName" : "/ecs/code-server-task",
+    "logStreamName" : "2026/05/15/code-server/38aa61185d764623b526c5ce1fbfae33",
+    "createdTime" : 1778861809113,
+    "firstEventTimestamp" : 1778861809240,
+    "lastEventTimestamp" : 1778861809244,
+    "lastIngestionTime" : 1778861809244,
+    "uploadSequenceToken" : "ada73980-e4c8-4611-bf0a-a282722af19b",
+    "storedBytes" : 771
+  },
+  "000000000000/us-east-1::/ecs/code-server-task::2026/05/15/code-server/fbb4fbc0f6b44890bc5416440f658733" : {
+    "logGroupName" : "/ecs/code-server-task",
+    "logStreamName" : "2026/05/15/code-server/fbb4fbc0f6b44890bc5416440f658733",
+    "createdTime" : 1778861883649,
+    "firstEventTimestamp" : 1778861883786,
+    "lastEventTimestamp" : 1778861883791,
+    "lastIngestionTime" : 1778861883791,
+    "uploadSequenceToken" : "7979378d-f59c-4635-a9b5-51421acb8403",
+    "storedBytes" : 771
+  },
+  "000000000000/us-east-1::/ecs/code-server-task::2026/05/15/code-server/69fed83068d54dbcbf2ec38f84afa54a" : {
+    "logGroupName" : "/ecs/code-server-task",
+    "logStreamName" : "2026/05/15/code-server/69fed83068d54dbcbf2ec38f84afa54a",
+    "createdTime" : 1778863272625,
+    "firstEventTimestamp" : 1778863272756,
+    "lastEventTimestamp" : 1778863285645,
+    "lastIngestionTime" : 1778863285645,
+    "uploadSequenceToken" : "e49bf486-c050-4fbd-a380-8a75956cf694",
+    "storedBytes" : 2255
+  },
+  "000000000000/us-east-1::/aws/ecr/registry::2026/05/15/9210a2fc" : {
+    "logGroupName" : "/aws/ecr/registry",
+    "logStreamName" : "2026/05/15/9210a2fc",
+    "createdTime" : 1778861514998,
+    "firstEventTimestamp" : 1778861515000,
+    "lastEventTimestamp" : 1778862049966,
+    "lastIngestionTime" : 1778862049966,
+    "uploadSequenceToken" : "af21684f-48fc-424c-9118-3ae15b02af39",
+    "storedBytes" : 814368
+  },
+  "000000000000/us-east-1::/ecs/code-server-task::2026/05/15/code-server/bf1269a345274df2ae6058f3b7f88abe" : {
+    "logGroupName" : "/ecs/code-server-task",
+    "logStreamName" : "2026/05/15/code-server/bf1269a345274df2ae6058f3b7f88abe",
+    "createdTime" : 1778861694222,
+    "firstEventTimestamp" : 1778861694446,
+    "lastEventTimestamp" : 1778861694452,
+    "lastIngestionTime" : 1778861694452,
+    "uploadSequenceToken" : "29f0dde7-497f-40fb-8dc3-639690e967d2",
+    "storedBytes" : 771
+  },
+  "000000000000/us-east-1::/aws/ecr/registry::2026/05/15/8cfb0533" : {
+    "logGroupName" : "/aws/ecr/registry",
+    "logStreamName" : "2026/05/15/8cfb0533",
+    "createdTime" : 1778863262185,
+    "firstEventTimestamp" : 1778863262186,
+    "lastEventTimestamp" : 1778864730365,
+    "lastIngestionTime" : 1778864730365,
+    "uploadSequenceToken" : "5d7b2d8b-80fe-4143-86dc-0afbe0dd0a7f",
+    "storedBytes" : 610488
+  },
+  "000000000000/us-east-1::/ecs/code-server-task::2026/05/15/code-server/bcd1ad27aa8f4e85885be4396e448c48" : {
+    "logGroupName" : "/ecs/code-server-task",
+    "logStreamName" : "2026/05/15/code-server/bcd1ad27aa8f4e85885be4396e448c48",
+    "createdTime" : 1778862055403,
+    "firstEventTimestamp" : 1778862055543,
+    "lastEventTimestamp" : 1778862465064,
+    "lastIngestionTime" : 1778862465064,
+    "uploadSequenceToken" : "e457be89-660f-4340-8615-69f82daca0f9",
+    "storedBytes" : 27368
+  },
+  "000000000000/us-east-1::/ecs/code-server-task::2026/05/15/code-server/03cf0e949cdb475bb9fd022b31ba6ef2" : {
+    "logGroupName" : "/ecs/code-server-task",
+    "logStreamName" : "2026/05/15/code-server/03cf0e949cdb475bb9fd022b31ba6ef2",
+    "createdTime" : 1778864732608,
+    "firstEventTimestamp" : 1778864732749,
+    "lastEventTimestamp" : 1778864741167,
+    "lastIngestionTime" : 1778864741167,
+    "uploadSequenceToken" : "1c02d004-9bb5-4859-98e2-7f7cc6c5b0a2",
+    "storedBytes" : 2133
+  }
+}

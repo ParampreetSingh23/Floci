@@ -1,0 +1,20 @@
+services:
+  floci:
+    image: floci/floci:latest
+    ports:
+      - "4566:4566"
+    volumes:
+      - ./data:/app/data
+      - /var/run/docker.sock:/var/run/docker.sock
+    environment:
+      - FLOCI_DEFAULT_REGION=us-east-1
+      - FLOCI_STORAGE_MODE=hybrid
+
+  gateway:
+    image: alpine/socat
+    ports:
+      - "8080:8080"
+      - "3000:3000"
+    command: ["tcp-listen:8080,fork,reuseaddr", "tcp-connect:floci-floci-1:8080"] # Placeholder
+    depends_on:
+      - floci
